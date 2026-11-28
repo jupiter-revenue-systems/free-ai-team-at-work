@@ -165,7 +165,7 @@ AI doesn't do my job. It does the chores around my job, and I check everything b
 
 **Do it yourself: The 5-Hour Offer (free).** You're faster now. The 5-Hour Offer is the free pack that turns a skill you already have into one small side offer, next to your job. https://ekaistone.com/training
 
-**With me: Strategy Call.** A Strategy Call is 60 minutes with me, and you can use it for training on advanced AI for the way you work. https://ekaistone.com/strategy-session
+**With me: Strategy Session.** A Strategy Session is 60 minutes with me, and you can use it for training on advanced AI for the way you work. https://ekaistone.com/strategy-session
 
 **Done for you: Discovery Call.** If you also run a business and want agents built into it, every build starts with the Discovery Call. It's 30 minutes about the build. https://ekaistone.com/discovery-call
 
